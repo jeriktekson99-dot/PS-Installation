@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@605;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-forest-950: #031D0A;
+  --color-forest-900: #063B14;
+  --color-forest-800: #0B4619;
+  --color-forest-700: #126325;
+  --color-forest-600: #1B8133;
+  --color-forest-100: #E7ECE8;
+  --color-forest-50: #F3F6F4;
+  
+  --color-solar-yellow-500: #F2C100;
+  --color-solar-yellow-600: #E5B20D;
+  --color-solar-yellow-400: #FFD411;
+  --color-solar-yellow-100: #FFFDF0;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom scrollbar to match our aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #031D0A;
+}
+::-webkit-scrollbar-thumb {
+  background: #0B4619;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F2C100;
+}
+
+@keyframes scroll-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-scroll-right {
+  animation: scroll-right 25s linear infinite;
+}
+
+/* Rich Text WYSIWYG Content Rendering */
+.rich-text-preview h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #031D0A;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+.rich-text-preview h3 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #031D0A;
+  margin-top: 0.75rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+.rich-text-preview ul {
+  list-style-type: disc !important;
+  padding-left: 1.5rem !important;
+  margin-bottom: 0.75rem !important;
+  display: block !important;
+}
+.rich-text-preview ol {
+  list-style-type: decimal !important;
+  padding-left: 1.5rem !important;
+  margin-bottom: 0.75rem !important;
+  display: block !important;
+}
+.rich-text-preview li {
+  margin-bottom: 0.25rem;
+  display: list-item !important;
+}
+.rich-text-preview p {
+  margin-bottom: 0.5rem;
+}
+.rich-text-preview a {
+  color: #126325;
+  text-decoration: underline;
+  font-weight: 600;
+}
+.rich-text-preview a:hover {
+  color: #063B14;
+}
